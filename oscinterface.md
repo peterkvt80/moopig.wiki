@@ -1,7 +1,7 @@
  
 # /note - MIDI input
  
-`/note <midi pitch> <velocity>`* 
+`/note <midi pitch> <velocity>` 
 + \<midi pitch\>=0..127
 + \<velocity\>=0..127
 
@@ -26,34 +26,50 @@ Sets one of three oscillators to one of six waveforms.
 Sets the octave range of the input in terms of organ pitch.
 
 `/oscillator/tuning <offset> <oscix>`
-<offset>=-127..127
-<oscix> = 1..2
+* \<offset\>=-127..127
+* \<oscix\> = 1..2
+
 Sets the fine tuning offset of oscillator 1 or 2.  0 is no offset. -127 is down one octave, 128 is up one octave.
-/mixer/gain <gain> <sourceix>
-<gain>=0..127
-<sourceix> = 0..4
+
+`/mixer/gain <gain> <sourceix>`
+* \<gain\>=0..127
+* \<sourceix\> = 0..4
  
 Sets the mixer gain of an oscillator. The first three sources are the oscillators. Then external input, then noise.
+
 #/filter Filter parameters and contour. 24dB LP
-/filter/cutoff <freq>
-<freq>=-5..5
+
+`/filter/cutoff <freq>`
+* \<freq\>=-5..5
+
 Filter is 40Hz to 20kHz. Each division is one octave
-/filter/emphasis <emphasis>
-<emphasis>= 0..10
+
+`/filter/emphasis`
+* \<emphasis\>
+* \<emphasis\>= 0..10
+
 Emphasis units are not known.
-/filter/amount <amount>
-<amount>=0..10
+
+`/filter/amount <amount>`
+* \<amount\>=0..10
+
 Filter mix. 0=no filter, 10=max filter
 
-`/loudness ADSD`
-/loudness/attack <value>
-<value>=10..10000
+#/loudness ADSD
+
+`/loudness/attack <value>`
+* \<value\>=10..10000
+
 ADSD Attack time <value> is in ms.
-/loudness/decay <value>
-<value>=10..10000
+
+`/loudness/decay <value>`
+* \<value\>=10..10000
+
 ADSD Decay time <value> is in ms
-/loudness/sustain <gain>
-<gain>=0..127
+
+`/loudness/sustain <gain>`
+* \<gain\>=0..127
+
 ADSD sustain level
  
 `/output - final gain, muting and tuning tone. These commands were not defined. I just used the controls on my speaker system.`
